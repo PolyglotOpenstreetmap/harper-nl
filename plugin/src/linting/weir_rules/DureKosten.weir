@@ -1,0 +1,12 @@
+expr main (dure kosten)
+
+let message "Costs are high, not expensive."
+let messageNl "Kosten zijn hoog, niet duur."
+let description "Corrects `dure kosten` to `hoge kosten`."
+let descriptionNl "Verbetert `dure kosten` in `hoge kosten`."
+let kind "Redundancy"
+let becomes "hoge kosten"
+
+test "Dat geeft dure kosten." "Dat geeft hoge kosten."
+allows "Dat geeft hoge kosten."
+allows "Een dure auto kosten we niet."

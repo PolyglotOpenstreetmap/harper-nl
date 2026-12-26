@@ -1,0 +1,6882 @@
+{
+ "#": [
+  "Dutch dictionary data for Harper.",
+  "Derived from OpenTaal/opentaal-hunspell <https://github.com/OpenTaal/opentaal-hunspell>.",
+  "Copyright (c) 2020, OpenTaal. All rights reserved.",
+  "SPDX-License-Identifier: BSD-3-Clause (full text: LICENSE-OPENTAAL.txt)",
+  "GENERATED FILE, do not edit by hand. Rebuild with scripts/build_data.py.",
+  "Source revision: ad0351b (2023-03-10)"
+ ],
+ "affixes": {
+  "": {
+   "#": "OpenTaal suffix class CA",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class CB",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Cd",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ce",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ya, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "tje",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ya, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "tjes",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yb, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "je",
+     "condition": "[^m]"
+    },
+    {
+     "remove": "",
+     "add": "pje",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "pjes",
+     "condition": "m"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yb, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "jes",
+     "condition": "[^m]"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yc, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "g",
+     "add": "kje",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yc, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "g",
+     "add": "kjes",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yd, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "etje",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yd, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "etjes",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ye, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "atje",
+     "condition": "a"
+    },
+    {
+     "remove": "",
+     "add": "utje",
+     "condition": "u"
+    },
+    {
+     "remove": "",
+     "add": "otje",
+     "condition": "o"
+    },
+    {
+     "remove": "",
+     "add": "etje",
+     "condition": "i"
+    },
+    {
+     "remove": "é",
+     "add": "eetje",
+     "condition": "é"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ye, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "atjes",
+     "condition": "a"
+    },
+    {
+     "remove": "",
+     "add": "utjes",
+     "condition": "u"
+    },
+    {
+     "remove": "",
+     "add": "otjes",
+     "condition": "o"
+    },
+    {
+     "remove": "",
+     "add": "etjes",
+     "condition": "i"
+    },
+    {
+     "remove": "é",
+     "add": "eetjes",
+     "condition": "é"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yf, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "betje",
+     "condition": "b"
+    },
+    {
+     "remove": "",
+     "add": "getje",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "ketje",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "letje",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "metje",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "netje",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "petje",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "retje",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "setje",
+     "condition": "s"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yf, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "betjes",
+     "condition": "b"
+    },
+    {
+     "remove": "",
+     "add": "getjes",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "ketjes",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "letjes",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "metjes",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "netjes",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "petjes",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "retjes",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "setjes",
+     "condition": "s"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yg, ts:NN1r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "'tje",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Yg, ts:NN2r",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "'tjes",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Za, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zu",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "ium"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zu, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "ium",
+     "add": "ia",
+     "condition": "ium"
+    },
+    {
+     "remove": "icus",
+     "add": "ici",
+     "condition": "icus"
+    },
+    {
+     "remove": "icus",
+     "add": "ica",
+     "condition": "icus"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zx, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "um",
+     "add": "a",
+     "condition": "um"
+    },
+    {
+     "remove": "us",
+     "add": "i",
+     "condition": "us"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zb, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "en",
+     "condition": "[^eo]"
+    },
+    {
+     "remove": "",
+     "add": "ën",
+     "condition": "[eo]"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zc, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zd, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "heid",
+     "add": "heden",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ze, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ben",
+     "condition": "b"
+    },
+    {
+     "remove": "",
+     "add": "den",
+     "condition": "d"
+    },
+    {
+     "remove": "",
+     "add": "fen",
+     "condition": "f"
+    },
+    {
+     "remove": "",
+     "add": "gen",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "ken",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "len",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "men",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "nen",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "pen",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "sen",
+     "condition": "s"
+    },
+    {
+     "remove": "",
+     "add": "ren",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "ten",
+     "condition": "t"
+    },
+    {
+     "remove": "",
+     "add": "zen",
+     "condition": "z"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zf, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "al",
+     "add": "len",
+     "condition": "l"
+    },
+    {
+     "remove": "ar",
+     "add": "ren",
+     "condition": "r"
+    },
+    {
+     "remove": "an",
+     "add": "nen",
+     "condition": "n"
+    },
+    {
+     "remove": "ad",
+     "add": "den",
+     "condition": "d"
+    },
+    {
+     "remove": "ak",
+     "add": "ken",
+     "condition": "k"
+    },
+    {
+     "remove": "ap",
+     "add": "pen",
+     "condition": "p"
+    },
+    {
+     "remove": "as",
+     "add": "zen",
+     "condition": "s"
+    },
+    {
+     "remove": "af",
+     "add": "ven",
+     "condition": "f"
+    },
+    {
+     "remove": "am",
+     "add": "men",
+     "condition": "m"
+    },
+    {
+     "remove": "at",
+     "add": "ten",
+     "condition": "t"
+    },
+    {
+     "remove": "ag",
+     "add": "gen",
+     "condition": "g"
+    },
+    {
+     "remove": "el",
+     "add": "len",
+     "condition": "l"
+    },
+    {
+     "remove": "er",
+     "add": "ren",
+     "condition": "r"
+    },
+    {
+     "remove": "en",
+     "add": "nen",
+     "condition": "n"
+    },
+    {
+     "remove": "ed",
+     "add": "den",
+     "condition": "d"
+    },
+    {
+     "remove": "ek",
+     "add": "ken",
+     "condition": "k"
+    },
+    {
+     "remove": "ep",
+     "add": "pen",
+     "condition": "p"
+    },
+    {
+     "remove": "es",
+     "add": "zen",
+     "condition": "s"
+    },
+    {
+     "remove": "ef",
+     "add": "ven",
+     "condition": "f"
+    },
+    {
+     "remove": "em",
+     "add": "men",
+     "condition": "m"
+    },
+    {
+     "remove": "et",
+     "add": "ten",
+     "condition": "t"
+    },
+    {
+     "remove": "eg",
+     "add": "gen",
+     "condition": "g"
+    },
+    {
+     "remove": "ol",
+     "add": "len",
+     "condition": "l"
+    },
+    {
+     "remove": "or",
+     "add": "ren",
+     "condition": "r"
+    },
+    {
+     "remove": "on",
+     "add": "nen",
+     "condition": "n"
+    },
+    {
+     "remove": "od",
+     "add": "den",
+     "condition": "d"
+    },
+    {
+     "remove": "ok",
+     "add": "ken",
+     "condition": "k"
+    },
+    {
+     "remove": "op",
+     "add": "pen",
+     "condition": "p"
+    },
+    {
+     "remove": "os",
+     "add": "zen",
+     "condition": "s"
+    },
+    {
+     "remove": "of",
+     "add": "ven",
+     "condition": "f"
+    },
+    {
+     "remove": "om",
+     "add": "men",
+     "condition": "m"
+    },
+    {
+     "remove": "ot",
+     "add": "ten",
+     "condition": "t"
+    },
+    {
+     "remove": "og",
+     "add": "gen",
+     "condition": "g"
+    },
+    {
+     "remove": "ul",
+     "add": "len",
+     "condition": "l"
+    },
+    {
+     "remove": "ur",
+     "add": "ren",
+     "condition": "r"
+    },
+    {
+     "remove": "un",
+     "add": "nen",
+     "condition": "n"
+    },
+    {
+     "remove": "ud",
+     "add": "den",
+     "condition": "d"
+    },
+    {
+     "remove": "uk",
+     "add": "ken",
+     "condition": "k"
+    },
+    {
+     "remove": "up",
+     "add": "pen",
+     "condition": "p"
+    },
+    {
+     "remove": "us",
+     "add": "zen",
+     "condition": "s"
+    },
+    {
+     "remove": "uf",
+     "add": "ven",
+     "condition": "f"
+    },
+    {
+     "remove": "um",
+     "add": "men",
+     "condition": "m"
+    },
+    {
+     "remove": "ut",
+     "add": "ten",
+     "condition": "t"
+    },
+    {
+     "remove": "ug",
+     "add": "gen",
+     "condition": "g"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zg, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "af",
+     "add": "fen",
+     "condition": "."
+    },
+    {
+     "remove": "of",
+     "add": "fen",
+     "condition": "."
+    },
+    {
+     "remove": "es",
+     "add": "sen",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zh, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "s",
+     "add": "zen",
+     "condition": "s"
+    },
+    {
+     "remove": "f",
+     "add": "ven",
+     "condition": "f"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zi, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "n",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zj, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "n",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class PN, ts:DT",
+   "kind": "suffix",
+   "cross_product": false,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "'",
+     "condition": "[hsxz]"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[^a][a]"
+    },
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "[a]a"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[^aeou][i]"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[^o][o]"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[^aeou][u]"
+    },
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "[bcdefghjklmnpqrtuüvwxzéëâïóçà]"
+    },
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "[oe]y"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[^eo]y"
+    },
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "[aeuo]i"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "[bcdeéfghijklmnopqrstuvwxyz]a"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "che"
+    },
+    {
+     "remove": "",
+     "add": "'s",
+     "condition": "dge"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class PI, ts:NN1d",
+   "kind": "suffix",
+   "cross_product": false,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "se",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class PJ, ts:NN1d",
+   "kind": "suffix",
+   "cross_product": false,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "aar",
+     "condition": "en"
+    },
+    {
+     "remove": "",
+     "add": "mer",
+     "condition": "m"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class PK, ts:NN1d",
+   "kind": "suffix",
+   "cross_product": false,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "er",
+     "condition": "[^r]"
+    },
+    {
+     "remove": "",
+     "add": "der",
+     "condition": "r"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class PK, ts:NN2d",
+   "kind": "suffix",
+   "cross_product": false,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ers",
+     "condition": "[^r]"
+    },
+    {
+     "remove": "",
+     "add": "ders",
+     "condition": "r"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zk, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "en",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zk, ts:NN1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "e",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zm, ts:NN1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "heid",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Zm, ts:NN2",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "heden",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_plural": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Xe, ts:NN1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "e",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "noun": {
+       "is_singular": true
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pa",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "aaneen",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pb",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "aan",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pc",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achtereen",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pd",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achter",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pe",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achterna",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pf",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achterop",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pg",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achterover",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Ph",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achteruit",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pi",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "achterom",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pj",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "af",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pk",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "uiteen",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pl",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "bij",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pm",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "over",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pn",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "voor",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Po",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "binnen",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pp",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "door",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pq",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "dicht",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pr",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "mee",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Ps",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "uit",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class Pt",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "na",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class V3, ts:VB3",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "t",
+     "condition": "[^ao]"
+    },
+    {
+     "remove": "",
+     "add": "at",
+     "condition": "a"
+    },
+    {
+     "remove": "",
+     "add": "ot",
+     "condition": "o"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "THIRD_PERSON_SINGULAR"
+      }
+     }
+    }
+   ],
+   "base_metadata": {
+    "verb": {
+     "verb_form": "LEMMA"
+    }
+   }
+  },
+  "": {
+   "#": "OpenTaal suffix class Vp, ts:VBh1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "de",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vp, ts:VBh",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "den",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vq, ts:VBh1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "te",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vq, ts:VBh",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ten",
+     "condition": "."
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Va, ts:VBh1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "t",
+     "add": "de",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Va, ts:VBh",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "t",
+     "add": "den",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vb, ts:VBh1",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "t",
+     "add": "te",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vb, ts:VBh",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "t",
+     "add": "ten",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "verb": {
+       "verb_form": "PRETERITE"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vi, ts:PPn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "d",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Vi, ts:PPe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "de",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ve, ts:VBpe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "e",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Aa, ts:AJe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "e",
+     "condition": "[^e]"
+    },
+    {
+     "remove": "",
+     "add": "ë",
+     "condition": "e"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {}
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ab, ts:AJcn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "er",
+     "condition": "[^r]"
+    },
+    {
+     "remove": "",
+     "add": "der",
+     "condition": "r"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {
+       "degree": "Comparative"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ac, ts:AJce",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ere",
+     "condition": "[^r]"
+    },
+    {
+     "remove": "",
+     "add": "dere",
+     "condition": "r"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ad, ts:AJsn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "st",
+     "condition": "[^s]"
+    },
+    {
+     "remove": "",
+     "add": "t",
+     "condition": "s"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal prefix class A0",
+   "kind": "prefix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "aller",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ae, ts:AJse",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ste",
+     "condition": "[^s]"
+    },
+    {
+     "remove": "",
+     "add": "te",
+     "condition": "s"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ai, ts:i",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "s",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Al, ts:AJe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "ob",
+     "add": "be",
+     "condition": "oob"
+    },
+    {
+     "remove": "ad",
+     "add": "de",
+     "condition": "aad"
+    },
+    {
+     "remove": "ed",
+     "add": "de",
+     "condition": "eed"
+    },
+    {
+     "remove": "od",
+     "add": "de",
+     "condition": "ood"
+    },
+    {
+     "remove": "af",
+     "add": "ve",
+     "condition": "aaf"
+    },
+    {
+     "remove": "of",
+     "add": "ve",
+     "condition": "oof"
+    },
+    {
+     "remove": "ag",
+     "add": "ge",
+     "condition": "aag"
+    },
+    {
+     "remove": "eg",
+     "add": "ge",
+     "condition": "eeg"
+    },
+    {
+     "remove": "og",
+     "add": "ge",
+     "condition": "oog"
+    },
+    {
+     "remove": "ak",
+     "add": "ke",
+     "condition": "aak"
+    },
+    {
+     "remove": "ek",
+     "add": "ke",
+     "condition": "eek"
+    },
+    {
+     "remove": "ok",
+     "add": "ke",
+     "condition": "ook"
+    },
+    {
+     "remove": "al",
+     "add": "le",
+     "condition": "aal"
+    },
+    {
+     "remove": "el",
+     "add": "le",
+     "condition": "eel"
+    },
+    {
+     "remove": "ol",
+     "add": "le",
+     "condition": "ool"
+    },
+    {
+     "remove": "am",
+     "add": "me",
+     "condition": "aam"
+    },
+    {
+     "remove": "om",
+     "add": "me",
+     "condition": "oom"
+    },
+    {
+     "remove": "um",
+     "add": "me",
+     "condition": "uum"
+    },
+    {
+     "remove": "an",
+     "add": "ne",
+     "condition": "aan"
+    },
+    {
+     "remove": "en",
+     "add": "ne",
+     "condition": "een"
+    },
+    {
+     "remove": "on",
+     "add": "ne",
+     "condition": "oon"
+    },
+    {
+     "remove": "ar",
+     "add": "re",
+     "condition": "aar"
+    },
+    {
+     "remove": "or",
+     "add": "re",
+     "condition": "oor"
+    },
+    {
+     "remove": "es",
+     "add": "se",
+     "condition": "ees"
+    },
+    {
+     "remove": "at",
+     "add": "te",
+     "condition": "aat"
+    },
+    {
+     "remove": "et",
+     "add": "te",
+     "condition": "eet"
+    },
+    {
+     "remove": "ot",
+     "add": "te",
+     "condition": "oot"
+    },
+    {
+     "remove": "os",
+     "add": "ze",
+     "condition": "oos"
+    },
+    {
+     "remove": "us",
+     "add": "se",
+     "condition": "uus"
+    },
+    {
+     "remove": "ut",
+     "add": "te",
+     "condition": "uut"
+    },
+    {
+     "remove": "ur",
+     "add": "re",
+     "condition": "uur"
+    },
+    {
+     "remove": "er",
+     "add": "re",
+     "condition": "eer"
+    },
+    {
+     "remove": "op",
+     "add": "pe",
+     "condition": "oop"
+    },
+    {
+     "remove": "un",
+     "add": "ne",
+     "condition": "uun"
+    },
+    {
+     "remove": "em",
+     "add": "me",
+     "condition": "eem"
+    },
+    {
+     "remove": "ul",
+     "add": "le",
+     "condition": "uul"
+    },
+    {
+     "remove": "as",
+     "add": "se",
+     "condition": "aas"
+    },
+    {
+     "remove": "uk",
+     "add": "ke",
+     "condition": "uuk"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {}
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Am, ts:AJe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "eel",
+     "add": "ële",
+     "condition": "ieel"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {}
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class An, ts:AJe",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "de",
+     "condition": "d"
+    },
+    {
+     "remove": "",
+     "add": "fe",
+     "condition": "f"
+    },
+    {
+     "remove": "",
+     "add": "ge",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "ke",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "le",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "me",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "ne",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "pe",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "re",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "se",
+     "condition": "s"
+    },
+    {
+     "remove": "",
+     "add": "te",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {}
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ao, ts:AJc",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "der",
+     "condition": "d"
+    },
+    {
+     "remove": "",
+     "add": "fer",
+     "condition": "f"
+    },
+    {
+     "remove": "",
+     "add": "ger",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "ker",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "ler",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "mer",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "ner",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "per",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "rer",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "ser",
+     "condition": "s"
+    },
+    {
+     "remove": "",
+     "add": "ter",
+     "condition": "t"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {
+       "degree": "Comparative"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ap, ts:AJce",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "dere",
+     "condition": "d"
+    },
+    {
+     "remove": "",
+     "add": "fere",
+     "condition": "f"
+    },
+    {
+     "remove": "",
+     "add": "gere",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "kere",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "lere",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "mere",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "nere",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "pere",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "rere",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "sere",
+     "condition": "s"
+    },
+    {
+     "remove": "",
+     "add": "tere",
+     "condition": "t"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Aq, ts:AJcn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "ob",
+     "add": "ber",
+     "condition": "oob"
+    },
+    {
+     "remove": "ad",
+     "add": "der",
+     "condition": "aad"
+    },
+    {
+     "remove": "ed",
+     "add": "der",
+     "condition": "eed"
+    },
+    {
+     "remove": "od",
+     "add": "der",
+     "condition": "ood"
+    },
+    {
+     "remove": "af",
+     "add": "ver",
+     "condition": "aaf"
+    },
+    {
+     "remove": "of",
+     "add": "ver",
+     "condition": "oof"
+    },
+    {
+     "remove": "ag",
+     "add": "ger",
+     "condition": "aag"
+    },
+    {
+     "remove": "eg",
+     "add": "ger",
+     "condition": "eeg"
+    },
+    {
+     "remove": "og",
+     "add": "ger",
+     "condition": "oog"
+    },
+    {
+     "remove": "ak",
+     "add": "ker",
+     "condition": "aak"
+    },
+    {
+     "remove": "ek",
+     "add": "ker",
+     "condition": "eek"
+    },
+    {
+     "remove": "ok",
+     "add": "ker",
+     "condition": "ook"
+    },
+    {
+     "remove": "al",
+     "add": "ler",
+     "condition": "aal"
+    },
+    {
+     "remove": "el",
+     "add": "ler",
+     "condition": "eel"
+    },
+    {
+     "remove": "ol",
+     "add": "ler",
+     "condition": "ool"
+    },
+    {
+     "remove": "am",
+     "add": "mer",
+     "condition": "aam"
+    },
+    {
+     "remove": "om",
+     "add": "mer",
+     "condition": "oom"
+    },
+    {
+     "remove": "um",
+     "add": "mer",
+     "condition": "uum"
+    },
+    {
+     "remove": "an",
+     "add": "ner",
+     "condition": "aan"
+    },
+    {
+     "remove": "en",
+     "add": "ner",
+     "condition": "een"
+    },
+    {
+     "remove": "on",
+     "add": "ner",
+     "condition": "oon"
+    },
+    {
+     "remove": "es",
+     "add": "ser",
+     "condition": "ees"
+    },
+    {
+     "remove": "at",
+     "add": "ter",
+     "condition": "aat"
+    },
+    {
+     "remove": "et",
+     "add": "ter",
+     "condition": "eet"
+    },
+    {
+     "remove": "ot",
+     "add": "ter",
+     "condition": "oot"
+    },
+    {
+     "remove": "os",
+     "add": "zer",
+     "condition": "oos"
+    },
+    {
+     "remove": "us",
+     "add": "ser",
+     "condition": "uus"
+    },
+    {
+     "remove": "ut",
+     "add": "ter",
+     "condition": "uut"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {
+       "degree": "Comparative"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ar, ts:AJce",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "f",
+     "add": "ve",
+     "condition": "f"
+    },
+    {
+     "remove": "s",
+     "add": "ze",
+     "condition": "s"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class As, ts:AJcn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "f",
+     "add": "ver",
+     "condition": "f"
+    },
+    {
+     "remove": "s",
+     "add": "zer",
+     "condition": "s"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {
+       "degree": "Comparative"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ay, ts:AJcn",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "f",
+     "add": "vere",
+     "condition": "f"
+    },
+    {
+     "remove": "s",
+     "add": "zere",
+     "condition": "s"
+    }
+   ],
+   "target": [
+    {
+     "metadata": {
+      "adjective": {
+       "degree": "Comparative"
+      }
+     }
+    }
+   ],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class At, ts:AJci",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "ob",
+     "add": "bers",
+     "condition": "oob"
+    },
+    {
+     "remove": "ad",
+     "add": "ders",
+     "condition": "aad"
+    },
+    {
+     "remove": "ed",
+     "add": "ders",
+     "condition": "eed"
+    },
+    {
+     "remove": "od",
+     "add": "ders",
+     "condition": "ood"
+    },
+    {
+     "remove": "af",
+     "add": "vers",
+     "condition": "aaf"
+    },
+    {
+     "remove": "of",
+     "add": "vers",
+     "condition": "oof"
+    },
+    {
+     "remove": "ag",
+     "add": "gers",
+     "condition": "aag"
+    },
+    {
+     "remove": "eg",
+     "add": "gers",
+     "condition": "eeg"
+    },
+    {
+     "remove": "og",
+     "add": "gers",
+     "condition": "oog"
+    },
+    {
+     "remove": "ak",
+     "add": "kers",
+     "condition": "aak"
+    },
+    {
+     "remove": "ek",
+     "add": "kers",
+     "condition": "eek"
+    },
+    {
+     "remove": "ok",
+     "add": "kers",
+     "condition": "ook"
+    },
+    {
+     "remove": "al",
+     "add": "lers",
+     "condition": "aal"
+    },
+    {
+     "remove": "el",
+     "add": "lers",
+     "condition": "eel"
+    },
+    {
+     "remove": "ol",
+     "add": "lers",
+     "condition": "ool"
+    },
+    {
+     "remove": "am",
+     "add": "mers",
+     "condition": "aam"
+    },
+    {
+     "remove": "om",
+     "add": "mers",
+     "condition": "oom"
+    },
+    {
+     "remove": "um",
+     "add": "mers",
+     "condition": "uum"
+    },
+    {
+     "remove": "an",
+     "add": "ners",
+     "condition": "aan"
+    },
+    {
+     "remove": "en",
+     "add": "ners",
+     "condition": "een"
+    },
+    {
+     "remove": "on",
+     "add": "ners",
+     "condition": "oon"
+    },
+    {
+     "remove": "es",
+     "add": "sers",
+     "condition": "ees"
+    },
+    {
+     "remove": "at",
+     "add": "ters",
+     "condition": "aat"
+    },
+    {
+     "remove": "et",
+     "add": "ters",
+     "condition": "eet"
+    },
+    {
+     "remove": "ot",
+     "add": "ters",
+     "condition": "oot"
+    },
+    {
+     "remove": "os",
+     "add": "zers",
+     "condition": "oos"
+    },
+    {
+     "remove": "us",
+     "add": "sers",
+     "condition": "uus"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Au, ts:AJci",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "f",
+     "add": "vers",
+     "condition": "f"
+    },
+    {
+     "remove": "s",
+     "add": "zers",
+     "condition": "s"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Av, ts:AJci",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ders",
+     "condition": "d"
+    },
+    {
+     "remove": "",
+     "add": "fers",
+     "condition": "f"
+    },
+    {
+     "remove": "",
+     "add": "gers",
+     "condition": "g"
+    },
+    {
+     "remove": "",
+     "add": "kers",
+     "condition": "k"
+    },
+    {
+     "remove": "",
+     "add": "lers",
+     "condition": "l"
+    },
+    {
+     "remove": "",
+     "add": "mers",
+     "condition": "m"
+    },
+    {
+     "remove": "",
+     "add": "ners",
+     "condition": "n"
+    },
+    {
+     "remove": "",
+     "add": "pers",
+     "condition": "p"
+    },
+    {
+     "remove": "",
+     "add": "rers",
+     "condition": "r"
+    },
+    {
+     "remove": "",
+     "add": "sers",
+     "condition": "s"
+    },
+    {
+     "remove": "",
+     "add": "ters",
+     "condition": "t"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Aw, ts:AJci",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "ers",
+     "condition": "[^r]"
+    },
+    {
+     "remove": "",
+     "add": "ders",
+     "condition": "r"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ax, ts:AJce",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "ob",
+     "add": "bere",
+     "condition": "oob"
+    },
+    {
+     "remove": "ad",
+     "add": "dere",
+     "condition": "aad"
+    },
+    {
+     "remove": "ed",
+     "add": "dere",
+     "condition": "eed"
+    },
+    {
+     "remove": "od",
+     "add": "dere",
+     "condition": "ood"
+    },
+    {
+     "remove": "af",
+     "add": "vere",
+     "condition": "aaf"
+    },
+    {
+     "remove": "f",
+     "add": "vere",
+     "condition": "ief"
+    },
+    {
+     "remove": "of",
+     "add": "vere",
+     "condition": "oof"
+    },
+    {
+     "remove": "ag",
+     "add": "gere",
+     "condition": "aag"
+    },
+    {
+     "remove": "eg",
+     "add": "gere",
+     "condition": "eeg"
+    },
+    {
+     "remove": "og",
+     "add": "gere",
+     "condition": "oog"
+    },
+    {
+     "remove": "ak",
+     "add": "kere",
+     "condition": "aak"
+    },
+    {
+     "remove": "ek",
+     "add": "kere",
+     "condition": "eek"
+    },
+    {
+     "remove": "ok",
+     "add": "kere",
+     "condition": "ook"
+    },
+    {
+     "remove": "al",
+     "add": "lere",
+     "condition": "aal"
+    },
+    {
+     "remove": "el",
+     "add": "lere",
+     "condition": "eel"
+    },
+    {
+     "remove": "ol",
+     "add": "lere",
+     "condition": "ool"
+    },
+    {
+     "remove": "am",
+     "add": "mere",
+     "condition": "aam"
+    },
+    {
+     "remove": "om",
+     "add": "mere",
+     "condition": "oom"
+    },
+    {
+     "remove": "um",
+     "add": "mere",
+     "condition": "uum"
+    },
+    {
+     "remove": "an",
+     "add": "nere",
+     "condition": "aan"
+    },
+    {
+     "remove": "en",
+     "add": "nere",
+     "condition": "een"
+    },
+    {
+     "remove": "on",
+     "add": "nere",
+     "condition": "oon"
+    },
+    {
+     "remove": "es",
+     "add": "sere",
+     "condition": "ees"
+    },
+    {
+     "remove": "at",
+     "add": "tere",
+     "condition": "aat"
+    },
+    {
+     "remove": "et",
+     "add": "tere",
+     "condition": "eet"
+    },
+    {
+     "remove": "ot",
+     "add": "tere",
+     "condition": "oot"
+    },
+    {
+     "remove": "os",
+     "add": "zere",
+     "condition": "oos"
+    },
+    {
+     "remove": "us",
+     "add": "sere",
+     "condition": "uus"
+    },
+    {
+     "remove": "ut",
+     "add": "tere",
+     "condition": "uut"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gb, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "brug",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gd, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "dijk",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gs, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "straat",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gl, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "laan",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gh, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "hof",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gi, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "singel",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gp, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "plein",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gk, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "kanaal",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Ga, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "kade",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class Gw, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "",
+     "add": "weg",
+     "condition": "."
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class GL, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "straat",
+     "add": "laan",
+     "condition": "straat"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  },
+  "": {
+   "#": "OpenTaal suffix class GW, ts:DT",
+   "kind": "suffix",
+   "cross_product": true,
+   "replacements": [
+    {
+     "remove": "straat",
+     "add": "weg",
+     "condition": "straat"
+    }
+   ],
+   "target": [],
+   "base_metadata": {}
+  }
+ },
+ "properties": {},
+ "suggestions": {
+  "rep": [
+   [
+    "a's$",
+    "a"
+   ],
+   [
+    "a's$",
+    "ums"
+   ],
+   [
+    "pt$",
+    "bd"
+   ],
+   [
+    "^ad",
+    "ad_"
+   ],
+   [
+    "kju",
+    "cue"
+   ],
+   [
+    "^blackbox",
+    "black_box"
+   ],
+   [
+    "^bonvivant",
+    "bon_vivant"
+   ],
+   [
+    "en",
+    "e"
+   ],
+   [
+    "on",
+    "ont"
+   ],
+   [
+    "ingswaard",
+    "enswaard"
+   ],
+   [
+    "enswaard",
+    "igenswaard"
+   ],
+   [
+    "'er",
+    "ër"
+   ],
+   [
+    "ër",
+    "'er"
+   ],
+   [
+    "^immes$",
+    "immers"
+   ],
+   [
+    "os$",
+    "o's"
+   ],
+   [
+    "as$",
+    "a's"
+   ],
+   [
+    "us$",
+    "u's"
+   ],
+   [
+    "t",
+    "th"
+   ],
+   [
+    "oren",
+    "oors"
+   ],
+   [
+    "^een",
+    "een_"
+   ],
+   [
+    "wijziging",
+    "wijzing"
+   ],
+   [
+    "^clever$",
+    "slim"
+   ],
+   [
+    "^clevere$",
+    "slimme"
+   ],
+   [
+    "pake",
+    "opa"
+   ],
+   [
+    "rene",
+    "René"
+   ],
+   [
+    "^hoe",
+    "hoe_"
+   ],
+   [
+    "andere$",
+    "_andere"
+   ],
+   [
+    "^ge-update$",
+    "geüpdatet"
+   ],
+   [
+    "^als",
+    "als_"
+   ],
+   [
+    "^tenonder$",
+    "ten_onder"
+   ],
+   [
+    "^goeiedag$",
+    "goedendag"
+   ],
+   [
+    "^kunstof$",
+    "kunststof"
+   ],
+   [
+    "^dattie$",
+    "dat_hij"
+   ],
+   [
+    "^tezijnertijd$",
+    "te_zijner_tijd"
+   ],
+   [
+    "^te",
+    "te_"
+   ],
+   [
+    "ai",
+    "e"
+   ],
+   [
+    "^ter",
+    "ter_"
+   ],
+   [
+    "^stap-voor-stap",
+    "stap_voor_stap"
+   ],
+   [
+    "elkaar$",
+    "_elkaar"
+   ],
+   [
+    "^hierrond$",
+    "hieromheen"
+   ],
+   [
+    "^topdrie$",
+    "top_drie"
+   ],
+   [
+    "^topvier$",
+    "top_vier"
+   ],
+   [
+    "^topvijf$",
+    "top_vijf"
+   ],
+   [
+    "^andre$",
+    "André"
+   ],
+   [
+    "^eerstelijn$",
+    "eerste_lijn"
+   ],
+   [
+    "^aande$",
+    "aan_de"
+   ],
+   [
+    "^opde$",
+    "op_de"
+   ],
+   [
+    "^zg$",
+    "zgn."
+   ],
+   [
+    "^'s",
+    "'s_"
+   ],
+   [
+    "^ook",
+    "ook_"
+   ],
+   [
+    "check",
+    "cheque"
+   ],
+   [
+    "^us$",
+    "VS"
+   ],
+   [
+    "ore",
+    "oire"
+   ],
+   [
+    "oor",
+    "oir"
+   ],
+   [
+    "ä",
+    "-a"
+   ],
+   [
+    "ü",
+    "ue"
+   ],
+   [
+    "shock",
+    "choqu"
+   ],
+   [
+    "talmud",
+    "Talmoed"
+   ],
+   [
+    "kritik",
+    "critic"
+   ],
+   [
+    "copier",
+    "kopiër"
+   ],
+   [
+    "^new-york$",
+    "New_York"
+   ],
+   [
+    "ske",
+    "je"
+   ],
+   [
+    "hoof",
+    "hoofd"
+   ],
+   [
+    "^mmv$",
+    "m.m.v."
+   ],
+   [
+    "ii",
+    "ij"
+   ],
+   [
+    "^obv$",
+    "o.b.v."
+   ],
+   [
+    "^hawaii",
+    "Hawaï"
+   ],
+   [
+    "^alledrie$",
+    "alle_drie"
+   ],
+   [
+    "^voorzover$",
+    "voor_zover"
+   ],
+   [
+    "^dr$",
+    "dr."
+   ],
+   [
+    "^da's$",
+    "dat_is"
+   ],
+   [
+    "ings",
+    "ing"
+   ],
+   [
+    "heids",
+    "heid"
+   ],
+   [
+    "d$",
+    "t"
+   ],
+   [
+    "t$",
+    "d"
+   ],
+   [
+    "^newage$",
+    "new_age"
+   ],
+   [
+    "^newwave$",
+    "new_wave"
+   ],
+   [
+    "pas",
+    "wacht"
+   ],
+   [
+    "erer",
+    "er"
+   ],
+   [
+    "heid",
+    "heids"
+   ],
+   [
+    "ing",
+    "ings"
+   ],
+   [
+    "aa",
+    "a-a"
+   ],
+   [
+    "ae",
+    "a-e"
+   ],
+   [
+    "ai",
+    "a-i"
+   ],
+   [
+    "au",
+    "a-u"
+   ],
+   [
+    "ee",
+    "e-e"
+   ],
+   [
+    "ei",
+    "e-i"
+   ],
+   [
+    "eu",
+    "e-u"
+   ],
+   [
+    "ie",
+    "i-e"
+   ],
+   [
+    "ij",
+    "i-j"
+   ],
+   [
+    "oe",
+    "o-e"
+   ],
+   [
+    "oi",
+    "o-i"
+   ],
+   [
+    "oo",
+    "o-o"
+   ],
+   [
+    "ou",
+    "o-u"
+   ],
+   [
+    "ui",
+    "u-i"
+   ],
+   [
+    "uu",
+    "u-u"
+   ],
+   [
+    "te",
+    "tte"
+   ],
+   [
+    "s$",
+    "'s$"
+   ],
+   [
+    "s",
+    "ss"
+   ],
+   [
+    "e",
+    "en"
+   ],
+   [
+    "er",
+    "ërs"
+   ],
+   [
+    "ji",
+    "ij"
+   ],
+   [
+    "u",
+    "oe"
+   ],
+   [
+    "cleric",
+    "klerik"
+   ],
+   [
+    "acten",
+    "akte"
+   ],
+   [
+    "^uitge",
+    "uit_ge"
+   ],
+   [
+    "^optijd$",
+    "op_tijd"
+   ],
+   [
+    "^zoja$",
+    "zo_ja"
+   ],
+   [
+    "^overtijd$",
+    "over_tijd"
+   ],
+   [
+    "^oja$",
+    "o_ja"
+   ],
+   [
+    "^hautecouture$",
+    "haute_couture"
+   ],
+   [
+    "^opweg$",
+    "op_weg"
+   ],
+   [
+    "^vlnr$",
+    "v.l.n.r."
+   ],
+   [
+    "^aanme$",
+    "aan_me"
+   ],
+   [
+    "^zodadelijk$",
+    "zo_dadelijk"
+   ],
+   [
+    "ppie",
+    "bje"
+   ],
+   [
+    "te",
+    "ten"
+   ],
+   [
+    "^levenlang$",
+    "leven_lang"
+   ],
+   [
+    "^zogoed$",
+    "zo_goed"
+   ],
+   [
+    "iging",
+    "ing"
+   ],
+   [
+    "l",
+    "ll"
+   ],
+   [
+    "acapella",
+    "a_capella"
+   ],
+   [
+    "ors",
+    "oren"
+   ],
+   [
+    "ke",
+    "tje"
+   ],
+   [
+    "^volgas$",
+    "vol_gas"
+   ],
+   [
+    "se-zee",
+    "se_Zee"
+   ],
+   [
+    "ssie",
+    "sje"
+   ],
+   [
+    "^zovaak$",
+    "zo_vaak"
+   ],
+   [
+    "^nouja$",
+    "nou_ja"
+   ],
+   [
+    "^vz$",
+    "vz."
+   ],
+   [
+    "^vwb$",
+    "v.w.b."
+   ],
+   [
+    "d",
+    "dd"
+   ],
+   [
+    "^jongsaf$",
+    "jongs_af"
+   ],
+   [
+    "^nml$",
+    "namelijk"
+   ],
+   [
+    "^bijde$",
+    "bij_de"
+   ],
+   [
+    "^rekeninghoudend$",
+    "rekening_houdend"
+   ],
+   [
+    "achterkomen",
+    "achter_komen"
+   ],
+   [
+    "^usa$",
+    "VS"
+   ],
+   [
+    "^wnd$",
+    "wnd."
+   ],
+   [
+    "^beslaggenomen$",
+    "beslag_genomen"
+   ],
+   [
+    "^meerbepaald$",
+    "meer_bepaald"
+   ],
+   [
+    "^aanw$",
+    "aanw."
+   ],
+   [
+    "^gebr$",
+    "gebr."
+   ],
+   [
+    "^langetermijn$",
+    "lange_termijn"
+   ],
+   [
+    "^afl$",
+    "afl."
+   ],
+   [
+    "^thv$",
+    "t.h.v."
+   ],
+   [
+    "^normaalgesproken$",
+    "normaal_gesproken"
+   ],
+   [
+    "^afm$",
+    "afm."
+   ],
+   [
+    "^uppie$",
+    "eentje"
+   ],
+   [
+    "^prio$",
+    "prioriteit"
+   ],
+   [
+    "^kortgeding$",
+    "kort_geding"
+   ],
+   [
+    "iesie",
+    "itie"
+   ],
+   [
+    "pliesie",
+    "politie"
+   ],
+   [
+    "^dondersgoed$",
+    "donders_goed"
+   ],
+   [
+    "^inw$",
+    "inw."
+   ],
+   [
+    "kui",
+    "cul"
+   ],
+   [
+    "^allertijden$",
+    "aller_tijden"
+   ],
+   [
+    "^nogsteeds$",
+    "nog_steeds"
+   ],
+   [
+    "kamer",
+    "Kamer"
+   ],
+   [
+    "^jammergenoeg$",
+    "jammer_genoeg"
+   ],
+   [
+    "^secr$",
+    "secr."
+   ],
+   [
+    "^joint-venture$",
+    "joint_venture"
+   ],
+   [
+    "top-",
+    "top_"
+   ],
+   [
+    "^werkleer",
+    "werk-leer"
+   ],
+   [
+    "^afweet$",
+    "af_weet"
+   ],
+   [
+    "^status-quo$",
+    "status_quo"
+   ],
+   [
+    "heef",
+    "heeft"
+   ],
+   [
+    "^zg.$",
+    "zgn."
+   ],
+   [
+    "^achtneming$",
+    "inachtneming"
+   ],
+   [
+    "recht",
+    "rechts"
+   ],
+   [
+    "^jl$",
+    "jl."
+   ],
+   [
+    "^app$",
+    "applicatie"
+   ],
+   [
+    "^errug$",
+    "erg"
+   ],
+   [
+    "^inplaats$",
+    "in_plaats"
+   ],
+   [
+    "^nr$$",
+    "nr."
+   ],
+   [
+    "jrg",
+    "jarig"
+   ],
+   [
+    "^euri$",
+    "euro's"
+   ],
+   [
+    "^bijelkaar$",
+    "bij_elkaar"
+   ],
+   [
+    "^efkes$",
+    "eventjes"
+   ],
+   [
+    "^bbq$",
+    "barbecue"
+   ],
+   [
+    "-ie$",
+    "_hij"
+   ],
+   [
+    "^toeg$",
+    "toeg."
+   ],
+   [
+    "^hr$",
+    "hr."
+   ],
+   [
+    "^afb$",
+    "afb."
+   ],
+   [
+    "^rekenkamer",
+    "Rekenkamer"
+   ],
+   [
+    "^weldegelijk$",
+    "wel_degelijk"
+   ],
+   [
+    "^van",
+    "^van_"
+   ],
+   [
+    "^notabene$",
+    "nota_bene"
+   ],
+   [
+    "^div$",
+    "div."
+   ],
+   [
+    "^toptien$",
+    "top_tien"
+   ],
+   [
+    "^hey$",
+    "hé"
+   ],
+   [
+    "^b-h-v$",
+    "BHV"
+   ],
+   [
+    "^wwf$",
+    "WNF"
+   ],
+   [
+    "^maar",
+    "maar_"
+   ],
+   [
+    "^rk$",
+    "r.-k."
+   ],
+   [
+    "^vert$",
+    "vert."
+   ],
+   [
+    "rechtzaak",
+    "rechtszaak"
+   ],
+   [
+    "^afin$",
+    "enfin"
+   ],
+   [
+    "^fig$",
+    "fig."
+   ],
+   [
+    "^dee$",
+    "deed"
+   ],
+   [
+    "^drs$",
+    "drs."
+   ],
+   [
+    "ittee",
+    "ité"
+   ],
+   [
+    "^zorgdra",
+    "zorg_dra"
+   ],
+   [
+    "^pag$",
+    "pag."
+   ],
+   [
+    "x",
+    "ks"
+   ],
+   [
+    "^etcetera$",
+    "et_cetera"
+   ],
+   [
+    "^mar$",
+    "maar"
+   ],
+   [
+    "^marrok",
+    "Marok"
+   ],
+   [
+    "c",
+    "k"
+   ],
+   [
+    "^ing$",
+    "ing."
+   ],
+   [
+    "^vgl$",
+    "vgl."
+   ],
+   [
+    "^stcrt$",
+    "Stcrt."
+   ],
+   [
+    "^evt$",
+    "evt."
+   ],
+   [
+    "^vd$",
+    "van_de"
+   ],
+   [
+    "^effe$",
+    "even"
+   ],
+   [
+    "^geb$",
+    "geb."
+   ],
+   [
+    "nie",
+    "niet"
+   ],
+   [
+    "derde",
+    "_derde"
+   ],
+   [
+    "tweede",
+    "_tweede"
+   ],
+   [
+    "vierde$",
+    "_vierde"
+   ],
+   [
+    "vijfde$",
+    "_vijfde"
+   ],
+   [
+    "^bijv$",
+    "bijv."
+   ],
+   [
+    "copy",
+    "kopie"
+   ],
+   [
+    "j",
+    "ij"
+   ],
+   [
+    "ij",
+    "ij"
+   ],
+   [
+    "ï",
+    "-i"
+   ],
+   [
+    "c",
+    "ss"
+   ],
+   [
+    "e",
+    "ij"
+   ],
+   [
+    "é",
+    "ee"
+   ],
+   [
+    "g",
+    "ch"
+   ],
+   [
+    "ï",
+    "ii"
+   ],
+   [
+    "t",
+    "d"
+   ],
+   [
+    "u",
+    "ij"
+   ],
+   [
+    "x",
+    "cz"
+   ],
+   [
+    "y",
+    "ij"
+   ],
+   [
+    "z",
+    "ss"
+   ],
+   [
+    "s",
+    "sch"
+   ],
+   [
+    "ss",
+    "zz"
+   ],
+   [
+    "ch",
+    "g"
+   ],
+   [
+    "gg",
+    "ch"
+   ],
+   [
+    "ei",
+    "ij"
+   ],
+   [
+    "ij",
+    "ei"
+   ],
+   [
+    "ie",
+    "y"
+   ],
+   [
+    "ie",
+    "y'"
+   ],
+   [
+    "ee",
+    "é"
+   ],
+   [
+    "ee",
+    "ë"
+   ],
+   [
+    "ae",
+    "ë"
+   ],
+   [
+    "je",
+    "ë"
+   ],
+   [
+    "e's",
+    "és"
+   ],
+   [
+    "m'n",
+    "mijn"
+   ],
+   [
+    "^d'r$",
+    "haar"
+   ],
+   [
+    "^'r$",
+    "er"
+   ],
+   [
+    "^'r$",
+    "haar"
+   ],
+   [
+    "voor",
+    "voort"
+   ],
+   [
+    "voort",
+    "voor"
+   ],
+   [
+    "cht",
+    "gd"
+   ],
+   [
+    "burka",
+    "boerka"
+   ],
+   [
+    "eë",
+    "e-e"
+   ],
+   [
+    "o's",
+    "eaus"
+   ],
+   [
+    "oo",
+    "eau"
+   ],
+   [
+    "ok",
+    "eauc"
+   ],
+   [
+    "joe",
+    "u"
+   ],
+   [
+    "ui",
+    "eu"
+   ],
+   [
+    "iu",
+    "uï"
+   ],
+   [
+    "ies",
+    "isch"
+   ],
+   [
+    "ks",
+    "x"
+   ],
+   [
+    "kt",
+    "x"
+   ],
+   [
+    "ks",
+    "ct"
+   ],
+   [
+    "ks",
+    "cz"
+   ],
+   [
+    "ed",
+    "t"
+   ],
+   [
+    "k",
+    "qu"
+   ],
+   [
+    "kw",
+    "qu"
+   ],
+   [
+    "kw",
+    "cqu"
+   ],
+   [
+    "qu",
+    "k"
+   ],
+   [
+    "qu",
+    "kw"
+   ],
+   [
+    "kwie",
+    "cui"
+   ],
+   [
+    "kwie",
+    "cuit"
+   ],
+   [
+    "que",
+    "k"
+   ],
+   [
+    "ph",
+    "f"
+   ],
+   [
+    "ff",
+    "v"
+   ],
+   [
+    "ks",
+    "cc"
+   ],
+   [
+    "kk",
+    "cc"
+   ],
+   [
+    "cc",
+    "kk"
+   ],
+   [
+    "k",
+    "cc"
+   ],
+   [
+    "ele",
+    "elli"
+   ],
+   [
+    "ove",
+    "oof"
+   ],
+   [
+    "ool",
+    "ole"
+   ],
+   [
+    "age",
+    "aag"
+   ],
+   [
+    "lli",
+    "lj"
+   ],
+   [
+    "aj",
+    "aill"
+   ],
+   [
+    "lj",
+    "ill"
+   ],
+   [
+    "lis",
+    "lliss"
+   ],
+   [
+    "alie",
+    "aille"
+   ],
+   [
+    "nj",
+    "gn"
+   ],
+   [
+    "oer",
+    "oure"
+   ],
+   [
+    "ouqu",
+    "oek"
+   ],
+   [
+    "oe",
+    "out"
+   ],
+   [
+    "cou",
+    "koe"
+   ],
+   [
+    "ique",
+    "iek"
+   ],
+   [
+    "e",
+    "ai"
+   ],
+   [
+    "eks",
+    "ax"
+   ],
+   [
+    "tens",
+    "tigens"
+   ],
+   [
+    "g",
+    "gge"
+   ],
+   [
+    "de",
+    "dede"
+   ],
+   [
+    "ing",
+    "iging"
+   ],
+   [
+    "rres",
+    "ress"
+   ],
+   [
+    "bbon",
+    "bonn"
+   ],
+   [
+    "scus",
+    "cuss"
+   ],
+   [
+    "rondis",
+    "rrondiss"
+   ],
+   [
+    "abber",
+    "aberr"
+   ],
+   [
+    "ggres",
+    "gress"
+   ],
+   [
+    "acoll",
+    "accol"
+   ],
+   [
+    "plaudis",
+    "pplaudiss"
+   ],
+   [
+    "lluminim",
+    "lumini"
+   ],
+   [
+    "len",
+    "llenn"
+   ],
+   [
+    "ttel",
+    "tell"
+   ],
+   [
+    "acab",
+    "abrac"
+   ],
+   [
+    "ubi",
+    "ibu"
+   ],
+   [
+    "croc",
+    "krok"
+   ],
+   [
+    "ten",
+    "than"
+   ],
+   [
+    "uuk",
+    "uc"
+   ],
+   [
+    "eid",
+    "ijdt"
+   ],
+   [
+    "ters",
+    "teress"
+   ],
+   [
+    "iep",
+    "ype"
+   ],
+   [
+    "sen",
+    "sciën"
+   ],
+   [
+    "sens",
+    "sciënt"
+   ],
+   [
+    "kons",
+    "conc"
+   ],
+   [
+    "konsekw",
+    "consequ"
+   ],
+   [
+    "akkom",
+    "accomm"
+   ],
+   [
+    "statie",
+    "staatsie"
+   ],
+   [
+    "glij",
+    "gelei"
+   ],
+   [
+    "noot",
+    "note"
+   ],
+   [
+    "knoot",
+    "cnote"
+   ],
+   [
+    "usqu",
+    "uusk"
+   ],
+   [
+    "kass",
+    "caiss"
+   ],
+   [
+    "akel",
+    "acle"
+   ],
+   [
+    "crash",
+    "krach"
+   ],
+   [
+    "gynek",
+    "gynaec"
+   ],
+   [
+    "gine",
+    "gynae"
+   ],
+   [
+    "music",
+    "muzik"
+   ],
+   [
+    "^kiet$",
+    "quitte"
+   ],
+   [
+    "persé",
+    "per_se"
+   ],
+   [
+    "ruggegraad",
+    "ruggengraat"
+   ],
+   [
+    "^geupdate$",
+    "geüpdatet"
+   ],
+   [
+    "^zowiezo$",
+    "sowieso"
+   ],
+   [
+    "ceedee",
+    "cd"
+   ],
+   [
+    "ceedees",
+    "cd's"
+   ],
+   [
+    "grafitti",
+    "graffiti"
+   ],
+   [
+    "kangaroe",
+    "kangoeroe"
+   ],
+   [
+    "kassiere",
+    "caissière"
+   ],
+   [
+    "britanië",
+    "Brittannië"
+   ],
+   [
+    "britanie",
+    "Brittannië"
+   ],
+   [
+    "capucino",
+    "cappuccino"
+   ],
+   [
+    "celcius",
+    "Celsius"
+   ],
+   [
+    "kado",
+    "cadeau"
+   ],
+   [
+    "kado's",
+    "cadeaus"
+   ],
+   [
+    "kadootje",
+    "cadeautje"
+   ],
+   [
+    "comittee",
+    "comité"
+   ],
+   [
+    "committee",
+    "comité"
+   ],
+   [
+    "komitee",
+    "comité"
+   ],
+   [
+    "komittee",
+    "comité"
+   ],
+   [
+    "kommitee",
+    "comité"
+   ],
+   [
+    "kommittee",
+    "comité"
+   ],
+   [
+    "kwis",
+    "quiz"
+   ],
+   [
+    "kwissen",
+    "quizzen"
+   ],
+   [
+    "loupe",
+    "loep"
+   ],
+   [
+    "copy",
+    "kopij"
+   ],
+   [
+    "pitoresque",
+    "pittoreske"
+   ],
+   [
+    "reikweite",
+    "reikwijdte"
+   ],
+   [
+    "snietsel",
+    "schnitzel"
+   ],
+   [
+    "snitsel",
+    "schnitzel"
+   ],
+   [
+    "spagetie",
+    "spaghetti"
+   ],
+   [
+    "spagettie",
+    "spaghetti"
+   ],
+   [
+    "lazanja",
+    "lasagne"
+   ],
+   [
+    "attack",
+    "attaque"
+   ],
+   [
+    "^uptodate$",
+    "up-to-date"
+   ],
+   [
+    "caffeine",
+    "cafeïne"
+   ],
+   [
+    "enigsinds",
+    "enigszins"
+   ],
+   [
+    "klup",
+    "club"
+   ],
+   [
+    "wiskid",
+    "whizzkid"
+   ],
+   [
+    "kontakt",
+    "contact"
+   ],
+   [
+    "kontekst",
+    "context"
+   ],
+   [
+    "korrekt",
+    "correct"
+   ],
+   [
+    "^gestressed$",
+    "gestrest"
+   ],
+   [
+    "^zoëven$",
+    "zo-even"
+   ],
+   [
+    "dislek",
+    "dyslec"
+   ],
+   [
+    "dislektie",
+    "dyslexie"
+   ],
+   [
+    "disleksie",
+    "dyslexie"
+   ],
+   [
+    "dyslecten",
+    "dyslectici"
+   ],
+   [
+    "dyslect",
+    "dyslecticus"
+   ],
+   [
+    "dislekties",
+    "dyslectisch"
+   ],
+   [
+    "dyslexties",
+    "dyslectisch"
+   ],
+   [
+    "spel",
+    "spelling"
+   ],
+   [
+    "spelcheck",
+    "spellingcontrole"
+   ],
+   [
+    "spellingcheck",
+    "spellingcontrole"
+   ],
+   [
+    "spellingscheck",
+    "spellingcontrole"
+   ],
+   [
+    "aflas",
+    "afgelas"
+   ],
+   [
+    "^imho$",
+    "n.m.m."
+   ],
+   [
+    "^nmm$",
+    "n.m.m."
+   ],
+   [
+    "^ff$",
+    "even"
+   ],
+   [
+    "^ad$",
+    "A.D."
+   ],
+   [
+    "^dv$",
+    "D.V."
+   ],
+   [
+    "^hkh$",
+    "H.K.H."
+   ],
+   [
+    "^hm$",
+    "H.M."
+   ],
+   [
+    "^lb$",
+    "L.B."
+   ],
+   [
+    "^nb$",
+    "N.B."
+   ],
+   [
+    "^nh$",
+    "N.H."
+   ],
+   [
+    "^nn$",
+    "N.N."
+   ],
+   [
+    "^no$",
+    "N.O."
+   ],
+   [
+    "^nv$",
+    "N.V."
+   ],
+   [
+    "^nw$",
+    "N.W."
+   ],
+   [
+    "^olv$",
+    "O.L.V."
+   ],
+   [
+    "^rip$",
+    "R.I.P."
+   ],
+   [
+    "^st-",
+    "St.-"
+   ],
+   [
+    "^zh$",
+    "Z.H."
+   ],
+   [
+    "^zkh$",
+    "Z.K.H."
+   ],
+   [
+    "^ahw$",
+    "a.h.w."
+   ],
+   [
+    "^ajb$",
+    "a.j.b."
+   ],
+   [
+    "^am$",
+    "a.m."
+   ],
+   [
+    "^as$",
+    "a.s."
+   ],
+   [
+    "^aub$",
+    "a.u.b."
+   ],
+   [
+    "^bd$",
+    "b.d."
+   ],
+   [
+    "^bgg$",
+    "b.g.g."
+   ],
+   [
+    "^bvd$",
+    "b.v.d."
+   ],
+   [
+    "^cq$",
+    "c.q."
+   ],
+   [
+    "^cs$",
+    "c.s."
+   ],
+   [
+    "^ca$",
+    "ca."
+   ],
+   [
+    "^dd$",
+    "d.d."
+   ],
+   [
+    "^di$",
+    "d.i."
+   ],
+   [
+    "^dmv$",
+    "d.m.v."
+   ],
+   [
+    "^dwz$",
+    "d.w.z."
+   ],
+   [
+    "^ea$",
+    "e.a."
+   ],
+   [
+    "^ed$",
+    "e.d."
+   ],
+   [
+    "^eea$",
+    "e.e.a."
+   ],
+   [
+    "^eo$",
+    "e.o."
+   ],
+   [
+    "^ev$",
+    "e.v."
+   ],
+   [
+    "^eva$",
+    "e.v.a."
+   ],
+   [
+    "^ggd$",
+    "g.g.d."
+   ],
+   [
+    "^ic$",
+    "i.c."
+   ],
+   [
+    "^ie$",
+    "i.e."
+   ],
+   [
+    "^iha$",
+    "i.h.a."
+   ],
+   [
+    "^ihb$",
+    "i.h.b."
+   ],
+   [
+    "^im$",
+    "i.m."
+   ],
+   [
+    "^io$",
+    "i.o."
+   ],
+   [
+    "^iov$",
+    "i.o.v."
+   ],
+   [
+    "^ipv$",
+    "i.p.v."
+   ],
+   [
+    "^ism$",
+    "i.s.m."
+   ],
+   [
+    "^itt$",
+    "i.t.t."
+   ],
+   [
+    "^ivm$",
+    "i.v.m."
+   ],
+   [
+    "^izgst$",
+    "i.z.g.st."
+   ],
+   [
+    "^kk$",
+    "k.k."
+   ],
+   [
+    "^m$",
+    "m."
+   ],
+   [
+    "^maw$",
+    "m.a.w."
+   ],
+   [
+    "^mbt$",
+    "m.b.t."
+   ],
+   [
+    "^mbv$",
+    "m.b.v."
+   ],
+   [
+    "^mvg$",
+    "m.v.g."
+   ],
+   [
+    "^mi$",
+    "m.i."
+   ],
+   [
+    "^miv$",
+    "m.i.v."
+   ],
+   [
+    "^mm$",
+    "m.m."
+   ],
+   [
+    "^mn$",
+    "m.n."
+   ],
+   [
+    "^muv$",
+    "m.u.v."
+   ],
+   [
+    "^max$",
+    "max."
+   ],
+   [
+    "^mevr$",
+    "mevr."
+   ],
+   [
+    "^min$",
+    "min."
+   ],
+   [
+    "^mld$",
+    "mld."
+   ],
+   [
+    "^mln$",
+    "mln."
+   ],
+   [
+    "^mr$",
+    "mr."
+   ],
+   [
+    "^mw$",
+    "mw."
+   ],
+   [
+    "^nav$",
+    "n.a.v."
+   ],
+   [
+    "^notk$",
+    "n.o.t.k."
+   ],
+   [
+    "^nvt$",
+    "n.v.t."
+   ],
+   [
+    "^nl$",
+    "nl."
+   ],
+   [
+    "^nr$",
+    "nr."
+   ],
+   [
+    "^oa$",
+    "o.a."
+   ],
+   [
+    "^oi$",
+    "o.i."
+   ],
+   [
+    "^oid$",
+    "o.i.d."
+   ],
+   [
+    "^olv$",
+    "o.l.v."
+   ],
+   [
+    "^om$",
+    "o.m."
+   ],
+   [
+    "^ott$",
+    "o.t.t."
+   ],
+   [
+    "^ovt$",
+    "o.v.t."
+   ],
+   [
+    "^ovv$",
+    "o.v.v."
+   ],
+   [
+    "^p$",
+    "p."
+   ],
+   [
+    "^pm$",
+    "p.m."
+   ],
+   [
+    "^pp$",
+    "p.p."
+   ],
+   [
+    "^pw$",
+    "p.w."
+   ],
+   [
+    "^qed$",
+    "q.e.d."
+   ],
+   [
+    "^qq$",
+    "q.q."
+   ],
+   [
+    "^r-k$",
+    "r.-k."
+   ],
+   [
+    "^sj$",
+    "s.j."
+   ],
+   [
+    "^svp$",
+    "s.v.p."
+   ],
+   [
+    "^sr$",
+    "sr."
+   ],
+   [
+    "^tav$",
+    "t.a.v."
+   ],
+   [
+    "^tbv$",
+    "t.b.v."
+   ],
+   [
+    "^tgv$",
+    "t.g.v."
+   ],
+   [
+    "^tht$",
+    "t.h.t."
+   ],
+   [
+    "^tnv$",
+    "t.n.v."
+   ],
+   [
+    "^tov$",
+    "t.o.v."
+   ],
+   [
+    "^tw$",
+    "t.w."
+   ],
+   [
+    "^twv$",
+    "t.w.v."
+   ],
+   [
+    "^tzt$",
+    "t.z.t."
+   ],
+   [
+    "^vchr$",
+    "v.Chr."
+   ],
+   [
+    "^vd$",
+    "v.d."
+   ],
+   [
+    "^vh$",
+    "v.h."
+   ],
+   [
+    "^vtt$",
+    "v.t.t."
+   ],
+   [
+    "^vv$",
+    "v.v."
+   ],
+   [
+    "^vvt$",
+    "v.v.t."
+   ],
+   [
+    "^wo$",
+    "w.o."
+   ],
+   [
+    "^wvttk$",
+    "w.v.t.t.k."
+   ],
+   [
+    "^zg$",
+    "z.g."
+   ],
+   [
+    "^zgan$",
+    "z.g.a.n."
+   ],
+   [
+    "^zi$",
+    "z.i."
+   ],
+   [
+    "^zoz$",
+    "z.o.z."
+   ],
+   [
+    "^zsm$",
+    "z.s.m."
+   ],
+   [
+    "^idd$",
+    "inderdaad"
+   ],
+   [
+    "^etc$",
+    "etc."
+   ],
+   [
+    "mn",
+    "mijn"
+   ],
+   [
+    "^zn$",
+    "zijn"
+   ],
+   [
+    "^enz$",
+    "enz."
+   ],
+   [
+    "^dr$",
+    "haar"
+   ],
+   [
+    "^dr$",
+    "er"
+   ],
+   [
+    "o",
+    "eau"
+   ],
+   [
+    "k",
+    "c"
+   ],
+   [
+    "reïn",
+    "re-in"
+   ],
+   [
+    "^ontginden$",
+    "ontgonnen"
+   ],
+   [
+    "ginde",
+    "gon"
+   ],
+   [
+    "gind",
+    "gonnen"
+   ],
+   [
+    "cc",
+    "k"
+   ],
+   [
+    "rijgden",
+    "regen"
+   ],
+   [
+    "rijgde",
+    "reeg"
+   ],
+   [
+    "^gerijgd$",
+    "geregen"
+   ],
+   [
+    "^geweefd$",
+    "geweven"
+   ],
+   [
+    "ervaarde",
+    "ervoer"
+   ],
+   [
+    "ervaarden",
+    "ervoeren"
+   ],
+   [
+    "ok",
+    "oké"
+   ],
+   [
+    "spercibo",
+    "sperziebo"
+   ],
+   [
+    "^ondermeer$",
+    "onder_meer"
+   ],
+   [
+    "^maargoed$",
+    "maar_goed"
+   ],
+   [
+    "^opzich$",
+    "op_zich"
+   ],
+   [
+    "^openhaard$",
+    "open_haard"
+   ],
+   [
+    "zover$",
+    "_zover"
+   ],
+   [
+    "^zoniet$",
+    "zo_niet"
+   ],
+   [
+    "^vrijetijd$",
+    "vrije_tijd"
+   ],
+   [
+    "^danwel$",
+    "dan_wel"
+   ],
+   [
+    "^danwel$",
+    "of"
+   ],
+   [
+    "^maarja$",
+    "maar_ja"
+   ],
+   [
+    "^woonzorg",
+    "woon-zorg"
+   ],
+   [
+    "^warmtekracht",
+    "warmte-kracht"
+   ],
+   [
+    "^maagdarm",
+    "maag-darm"
+   ],
+   [
+    "^hartlong",
+    "hart-long"
+   ],
+   [
+    "^woonwerk",
+    "woon-werk"
+   ],
+   [
+    "^manvrouw",
+    "man-vrouw"
+   ],
+   [
+    "^bonusmalus",
+    "bonus-malus"
+   ],
+   [
+    "^ofzo$",
+    "of_zo"
+   ],
+   [
+    "^email$",
+    "e-mail"
+   ],
+   [
+    "^doormiddel$",
+    "door_middel"
+   ],
+   [
+    "^iedergeval$",
+    "ieder_geval"
+   ],
+   [
+    "^zometeen$",
+    "zo_meteen"
+   ],
+   [
+    "^hedentendage$",
+    "heden_ten_dage"
+   ],
+   [
+    "^puertorica",
+    "Puerto_Rica"
+   ],
+   [
+    "koko",
+    "coco"
+   ],
+   [
+    "ie",
+    "i"
+   ],
+   [
+    "i'i",
+    "ii"
+   ],
+   [
+    "^srilan",
+    "Sri_Lan"
+   ],
+   [
+    "^terzake$",
+    "ter_zake"
+   ],
+   [
+    "^zonodig$",
+    "zo_nodig"
+   ],
+   [
+    "^enzo$",
+    "en_zo"
+   ],
+   [
+    "^ingebruiknemen$",
+    "in_gebruik_nemen"
+   ],
+   [
+    "^instandhouden$",
+    "in_stand_houden"
+   ],
+   [
+    "^instandgehouden$",
+    "in_stand_gehouden"
+   ],
+   [
+    "^eraantoe$",
+    "er_aan_toe"
+   ],
+   [
+    "^totstandgekomen$",
+    "tot_stand_gekomen"
+   ],
+   [
+    "^totstandkomen$",
+    "tot_stand_komen"
+   ],
+   [
+    "^totnogtoe$",
+    "tot_nog_toe"
+   ],
+   [
+    "^inbeslaggenomen$",
+    "in_beslag_genomen"
+   ],
+   [
+    "^ervanuit$",
+    "er_van_uit"
+   ],
+   [
+    "^oorlogvoeren$",
+    "oorlog_voeren"
+   ],
+   [
+    "^nek-aan-nek$",
+    "^nek_aan_nek$"
+   ],
+   [
+    "^hoedanook$",
+    "hoe_dan_ook"
+   ],
+   [
+    "^voormij$",
+    "voor_mij"
+   ],
+   [
+    "^meekan$",
+    "mee_kan"
+   ],
+   [
+    "^perongeluk$",
+    "per_ongeluk"
+   ],
+   [
+    "^2e",
+    "tweede"
+   ],
+   [
+    "ei",
+    "ie"
+   ],
+   [
+    "heidstel",
+    "stel"
+   ],
+   [
+    "ij",
+    "ei"
+   ],
+   [
+    "intelligentie",
+    "inlichtingen"
+   ],
+   [
+    "ashkena",
+    "Asjkena"
+   ],
+   [
+    "gebeid",
+    "gebied"
+   ],
+   [
+    "veras",
+    "verras"
+   ],
+   [
+    "aanvaart",
+    "aanvaardt"
+   ],
+   [
+    "persentage",
+    "percentage"
+   ],
+   [
+    "vice-versa",
+    "vice_versa"
+   ],
+   [
+    "zorgdroeg",
+    "zorg_droeg"
+   ],
+   [
+    "fei",
+    "vij"
+   ],
+   [
+    "ee",
+    "ai"
+   ],
+   [
+    "gd",
+    "kt"
+   ],
+   [
+    "en",
+    "eren"
+   ],
+   [
+    "onderom",
+    "onder_om"
+   ],
+   [
+    "eit",
+    "ijd"
+   ],
+   [
+    "ieke",
+    "ische"
+   ],
+   [
+    "meniet",
+    "me_niet"
+   ],
+   [
+    "weder",
+    "terug"
+   ],
+   [
+    "^aanmoet",
+    "aan_moet"
+   ],
+   [
+    "^aange",
+    "aan_ge"
+   ],
+   [
+    "oë",
+    "o-e"
+   ],
+   [
+    "ct",
+    "x"
+   ],
+   [
+    "ppie",
+    "pje"
+   ],
+   [
+    "kkie",
+    "kje"
+   ],
+   [
+    "^Ij",
+    "IJ"
+   ],
+   [
+    "^Ij",
+    "Ei"
+   ],
+   [
+    "^IJ",
+    "Ei"
+   ],
+   [
+    "houmous",
+    "hummus"
+   ],
+   [
+    "^huis-aan-huis",
+    "huis_aan_huis"
+   ],
+   [
+    "ariju",
+    "arihu"
+   ],
+   [
+    "servie",
+    "Servië"
+   ],
+   [
+    "è",
+    "ai"
+   ],
+   [
+    "^sterks",
+    "sterk_s"
+   ],
+   [
+    "^superdeluxe",
+    "super-de-luxe"
+   ],
+   [
+    "twaalfeneenhalf",
+    "twaalf-en-een-half"
+   ],
+   [
+    "^Tweedeka",
+    "Tweede_Ka"
+   ],
+   [
+    "^tshi",
+    "T-shi"
+   ],
+   [
+    "gd",
+    "cht"
+   ],
+   [
+    "uberhaubt",
+    "überhaupt"
+   ],
+   [
+    "^dea",
+    "pro-dea"
+   ],
+   [
+    "uitkun",
+    "uit_kun"
+   ],
+   [
+    "uitsta",
+    "uit_sta"
+   ],
+   [
+    "^vanal",
+    "van_al"
+   ],
+   [
+    "^vand",
+    "van_d"
+   ],
+   [
+    "vinex",
+    "Vinex-"
+   ],
+   [
+    "^voorals",
+    "voor_als"
+   ],
+   [
+    "^volz",
+    "vol_z"
+   ],
+   [
+    "ctic",
+    "ktik"
+   ],
+   [
+    "ch",
+    "k"
+   ],
+   [
+    "^oo-s",
+    "au_s"
+   ],
+   [
+    "^oo-se",
+    "au_sé"
+   ],
+   [
+    "ij",
+    "ilj"
+   ],
+   [
+    "^kort-geding$",
+    "kort_geding"
+   ],
+   [
+    "^Jehovage",
+    "Jehova's_ge"
+   ],
+   [
+    "-en-een-half",
+    "ënhalf"
+   ],
+   [
+    "^doof-blind",
+    "doofblind"
+   ],
+   [
+    "boogywoogy",
+    "boogiewoogie"
+   ],
+   [
+    "^sch",
+    "sj"
+   ],
+   [
+    "^mond-op-mond",
+    "mond-tot-mond"
+   ],
+   [
+    "elijk",
+    "eling"
+   ],
+   [
+    "^kadoo",
+    "cadeau"
+   ],
+   [
+    "en",
+    "s"
+   ],
+   [
+    "burkah",
+    "boerka"
+   ],
+   [
+    "burqa",
+    "boerka"
+   ],
+   [
+    "sjiek",
+    "chic"
+   ],
+   [
+    "sjieke",
+    "chique"
+   ],
+   [
+    "sent",
+    "cent"
+   ],
+   [
+    "zoopje",
+    "zopie"
+   ],
+   [
+    "a-capella",
+    "a_capella"
+   ],
+   [
+    "algorithm",
+    "algoritme"
+   ],
+   [
+    "^au-s",
+    "au_s"
+   ],
+   [
+    "^au-se",
+    "au_sé"
+   ],
+   [
+    "^bon-vivant",
+    "bon_vivant"
+   ],
+   [
+    "broodje-aap",
+    "broodje_aap"
+   ],
+   [
+    "BSN-nummer",
+    "BSN"
+   ],
+   [
+    "carierre",
+    "carrière"
+   ],
+   [
+    "cariëre",
+    "carrière"
+   ],
+   [
+    "cariërre",
+    "carrière"
+   ],
+   [
+    "citohulp",
+    "Cito-hulp"
+   ],
+   [
+    "sierg",
+    "ciërg"
+   ],
+   [
+    "coq-au-vin",
+    "coq_au_vin"
+   ],
+   [
+    "ule",
+    "uul"
+   ],
+   [
+    "tyl",
+    "tylus"
+   ],
+   [
+    "sch",
+    "sj"
+   ],
+   [
+    "^haemorrh",
+    "hemorr"
+   ],
+   [
+    "handenspan",
+    "hand-_en_span"
+   ],
+   [
+    "ISBN-nr",
+    "ISBN"
+   ],
+   [
+    "kans",
+    "tweedekans"
+   ],
+   [
+    "klassiekara",
+    "Klassiek_Ara"
+   ],
+   [
+    "lijns",
+    "eerstelijns"
+   ],
+   [
+    "Mont-Saint",
+    "Mont_Saint"
+   ],
+   [
+    "oodle",
+    "oedel"
+   ],
+   [
+    "welwillig",
+    "willig"
+   ],
+   [
+    "willig",
+    "willend"
+   ],
+   [
+    "-ers",
+    "'ers"
+   ],
+   [
+    "^pvda",
+    "PvdA"
+   ],
+   [
+    "^youtube",
+    "YouTube"
+   ],
+   [
+    "^vvd-er",
+    "VVD'er"
+   ],
+   [
+    "Vinex-nota",
+    "Vinex"
+   ],
+   [
+    "synth",
+    "synthesizer"
+   ],
+   [
+    "garoo",
+    "goeroe"
+   ],
+   [
+    "^ict",
+    "ICT"
+   ],
+   [
+    "angstrom",
+    "ångström"
+   ],
+   [
+    "bagetalis",
+    "bagatellis"
+   ],
+   [
+    "^eens",
+    "ins"
+   ],
+   [
+    "x",
+    "sk"
+   ],
+   [
+    "capella",
+    "a-capella"
+   ],
+   [
+    "-",
+    "_"
+   ],
+   [
+    "^advocaat-generaals$",
+    "advocaten-generaal"
+   ],
+   [
+    "atie-",
+    "atie"
+   ],
+   [
+    "^deleted$",
+    "gedeletet"
+   ],
+   [
+    "ien",
+    "iënn"
+   ],
+   [
+    "vis",
+    "visvis"
+   ],
+   [
+    "^a",
+    "à_"
+   ],
+   [
+    "llen$",
+    "ls"
+   ],
+   [
+    "shawl",
+    "sjaal"
+   ],
+   [
+    "socie",
+    "ssocië"
+   ],
+   [
+    "^bain$",
+    "au_bain-marie"
+   ],
+   [
+    "^marie$",
+    "au_bain-marie"
+   ],
+   [
+    "^auditeurs-militairen$",
+    "auditeurs-militair"
+   ],
+   [
+    "^aux",
+    "au_sérieux"
+   ],
+   [
+    "ntlale",
+    "nt_la_le"
+   ],
+   [
+    "Mariatje",
+    "Ave_Mariaatje"
+   ],
+   [
+    "sitten",
+    "babysitten"
+   ],
+   [
+    "packer",
+    "backpacker"
+   ],
+   [
+    "beach",
+    "beachvolleybal"
+   ],
+   [
+    "-and-",
+    "_and_"
+   ],
+   [
+    "ai",
+    "è"
+   ],
+   [
+    "i-j",
+    "ij"
+   ],
+   [
+    "eet",
+    "èt"
+   ],
+   [
+    "s$",
+    "en"
+   ],
+   [
+    "boed",
+    "boeddh"
+   ],
+   [
+    "oezoe",
+    "ouzou"
+   ],
+   [
+    "^fide$",
+    "bonafide"
+   ],
+   [
+    "^booby$",
+    "boobytrap"
+   ],
+   [
+    "^woogie",
+    "boogiewoogie"
+   ],
+   [
+    "^bossa$",
+    "bossanova"
+   ],
+   [
+    "^bottom$",
+    "bottom-up"
+   ],
+   [
+    "^point",
+    "break-evenpoint"
+   ],
+   [
+    "^bric$",
+    "bric-à-brac"
+   ],
+   [
+    "^aapverha",
+    "broodjeaapverha"
+   ],
+   [
+    "sk",
+    "sch"
+   ],
+   [
+    "^bungee$",
+    "bungeejumpen"
+   ],
+   [
+    "^burn$",
+    "burn-out"
+   ],
+   [
+    "ñ",
+    "nh"
+   ],
+   [
+    "^girl$",
+    "callgirl"
+   ],
+   [
+    "cho$",
+    "ccio"
+   ],
+   [
+    "^caric",
+    "karik"
+   ],
+   [
+    "^catali",
+    "kataly"
+   ],
+   [
+    "ch",
+    "sj"
+   ],
+   [
+    "cc",
+    "qu"
+   ],
+   [
+    "co-e",
+    "coë"
+   ],
+   [
+    "co-o",
+    "coö"
+   ],
+   [
+    "c",
+    "qu"
+   ],
+   [
+    "conoi",
+    "connai"
+   ],
+   [
+    "^core$",
+    "corebusiness"
+   ],
+   [
+    "^corned$",
+    "cornedbeef"
+   ],
+   [
+    "^cotelette$",
+    "kotelet"
+   ],
+   [
+    "^count$",
+    "countdown"
+   ],
+   [
+    "ck",
+    "qu"
+   ],
+   [
+    "y's$",
+    "ies"
+   ],
+   [
+    "débâ",
+    "deba"
+   ],
+   [
+    "vu",
+    "déjà-vu"
+   ],
+   [
+    "^DES-",
+    "des"
+   ],
+   [
+    "ser",
+    "siër"
+   ],
+   [
+    "^dislectie$",
+    "dyslexie"
+   ],
+   [
+    "^zelfza",
+    "doe-het-zelfza"
+   ],
+   [
+    "^dress$",
+    "dresscode"
+   ],
+   [
+    "-en-",
+    "-_en_"
+   ],
+   [
+    "^E-coli",
+    "E._coli"
+   ],
+   [
+    "kk",
+    "qu"
+   ],
+   [
+    "-de-",
+    "_de_"
+   ],
+   [
+    "^edammer",
+    "Edammer_"
+   ],
+   [
+    "^allemans$",
+    "allemansvriend"
+   ],
+   [
+    "op",
+    "-op-"
+   ],
+   [
+    "^eklek",
+    "eclec"
+   ],
+   [
+    "extacy",
+    "ecstasy"
+   ],
+   [
+    "^facility$",
+    "facilitymanager"
+   ],
+   [
+    "^fajies",
+    "failliss"
+   ],
+   [
+    "eu",
+    "ö"
+   ],
+   [
+    "f",
+    "ph"
+   ],
+   [
+    "^yong$",
+    "foeyonghai"
+   ],
+   [
+    "ji",
+    "y"
+   ],
+   [
+    "sit",
+    "syth"
+   ],
+   [
+    "wiel",
+    "wheel"
+   ],
+   [
+    "-e",
+    "ë"
+   ],
+   [
+    "-u",
+    "ü"
+   ],
+   [
+    "bd",
+    "pt"
+   ],
+   [
+    "ï",
+    "ji"
+   ],
+   [
+    "guerila",
+    "guerrilla"
+   ],
+   [
+    "-over-",
+    "over"
+   ],
+   [
+    "ii",
+    "ï"
+   ],
+   [
+    "ij",
+    "idj"
+   ],
+   [
+    "^pants$",
+    "hotpants"
+   ],
+   [
+    "y",
+    "ie"
+   ],
+   [
+    "es",
+    "eën"
+   ],
+   [
+    "-en-",
+    "_en_"
+   ],
+   [
+    "^inside$",
+    "inside-information"
+   ],
+   [
+    "ous",
+    "oez"
+   ],
+   [
+    "kliche",
+    "cliché"
+   ],
+   [
+    "knackebrod",
+    "knäckebröd"
+   ],
+   [
+    "^know$",
+    "knowhow"
+   ],
+   [
+    "kok",
+    "cock"
+   ],
+   [
+    "konfek",
+    "confec"
+   ],
+   [
+    "konk",
+    "conc"
+   ],
+   [
+    "kung",
+    "kungfu"
+   ],
+   [
+    "kwantifiëren",
+    "kwantificeren"
+   ],
+   [
+    "^shave$",
+    "ladyshave"
+   ],
+   [
+    "^laisser$",
+    "lasser-faire"
+   ],
+   [
+    "^laissez$",
+    "lassez-passer"
+   ],
+   [
+    "ooch",
+    "og"
+   ],
+   [
+    "s",
+    "'s-"
+   ],
+   [
+    "ch",
+    "gg"
+   ],
+   [
+    "^afstandsraket",
+    "middellangeafstandsraket"
+   ],
+   [
+    "e",
+    "-E"
+   ],
+   [
+    "Navo",
+    "NAVO"
+   ],
+   [
+    "^nekrace",
+    "nek-aan-nekrace"
+   ],
+   [
+    "a",
+    "-A"
+   ],
+   [
+    "b",
+    "-B"
+   ],
+   [
+    "oe",
+    "u"
+   ],
+   [
+    "^line",
+    "offline"
+   ],
+   [
+    "^side",
+    "offside"
+   ],
+   [
+    "^vive",
+    "qui-vive"
+   ],
+   [
+    "orang$",
+    "orang-oetan"
+   ],
+   [
+    "^osso$",
+    "ossobuco"
+   ],
+   [
+    "c",
+    "cque"
+   ],
+   [
+    "^zoutstel$",
+    "peper-en-zoutstel"
+   ],
+   [
+    "ë",
+    "ce"
+   ],
+   [
+    "^porter$",
+    "prêt-à-porter"
+   ],
+   [
+    "quartz",
+    "kwarts"
+   ],
+   [
+    "otje",
+    "teje"
+   ],
+   [
+    "^claude",
+    "reine-claude"
+   ],
+   [
+    "^rhythm$",
+    "rhythm-and-blues"
+   ],
+   [
+    "^afschip$",
+    "rij-op-rij-afschip"
+   ],
+   [
+    "^riot$",
+    "riotgun"
+   ],
+   [
+    "yth",
+    "it"
+   ],
+   [
+    "^science$",
+    "sciencefiction"
+   ],
+   [
+    "semi-",
+    "semi"
+   ],
+   [
+    "ië",
+    "ye"
+   ],
+   [
+    "sj",
+    "ch"
+   ],
+   [
+    "sjisj",
+    "shish"
+   ],
+   [
+    "skylijn",
+    "skyline"
+   ],
+   [
+    "-N",
+    "n"
+   ],
+   [
+    "^chiën$",
+    "tai-chiën"
+   ],
+   [
+    "ek",
+    "ac"
+   ],
+   [
+    "^dege$",
+    "terdege"
+   ],
+   [
+    "^nauwernood$",
+    "ternauwernood"
+   ],
+   [
+    "^zelfder$",
+    "terzelfder"
+   ],
+   [
+    "eu",
+    "o"
+   ],
+   [
+    "euten",
+    "ote"
+   ],
+   [
+    "totdantoe",
+    "tot_dan_toe"
+   ],
+   [
+    "^trait$",
+    "trait-d'union"
+   ],
+   [
+    "se",
+    "zen"
+   ],
+   [
+    "duizend",
+    "duizend_"
+   ],
+   [
+    "U",
+    "Oe"
+   ],
+   [
+    "van-heinde-en-verre",
+    "van_heinde_en_verre"
+   ],
+   [
+    "Vangogh",
+    "Van_Gogh"
+   ],
+   [
+    "vanjongsafaan",
+    "van_jongsaf_aan"
+   ],
+   [
+    "verkavelings-Vlaams",
+    "Verkavelingsvlaams"
+   ],
+   [
+    "^voice$",
+    "voicemail"
+   ],
+   [
+    "^dovemans$",
+    "dovemansoren"
+   ],
+   [
+    "^voordegekhouderij",
+    "voor-de-gek-houderij"
+   ],
+   [
+    "ita",
+    "atel"
+   ],
+   [
+    "eeuws",
+    "19e-eeuws"
+   ],
+   [
+    "km",
+    "30km"
+   ],
+   [
+    "7-7",
+    "7/7"
+   ],
+   [
+    "a-b-c",
+    "abc"
+   ],
+   [
+    "à-la-carte",
+    "à-la-carterestaurant"
+   ],
+   [
+    "^abc",
+    "ABC"
+   ],
+   [
+    "^abra",
+    "abracadabra"
+   ],
+   [
+    "ieten",
+    "its"
+   ],
+   [
+    "antwoord",
+    "vraag-en-antwoord"
+   ],
+   [
+    "ings",
+    "ingen"
+   ],
+   [
+    "Royce",
+    "Rolls-Royce"
+   ],
+   [
+    "atatfriet",
+    "atates-frites"
+   ],
+   [
+    "atat-friet",
+    "atates-frites"
+   ],
+   [
+    "meerkeuze",
+    "meerkeuzevraag"
+   ],
+   [
+    "kristal",
+    "Kristall"
+   ],
+   [
+    "staart",
+    "kop-staart"
+   ],
+   [
+    "snelheids",
+    "hogesnelheids"
+   ],
+   [
+    "steen",
+    "eerstesteen"
+   ],
+   [
+    "ij",
+    "ie"
+   ],
+   [
+    "bij",
+    "dichtstbij"
+   ],
+   [
+    "never-nooit-niet",
+    "never_nooit_niet"
+   ],
+   [
+    "deus-ex-machina",
+    "deus_ex_machina"
+   ],
+   [
+    "end",
+    "ig"
+   ],
+   [
+    "^hai$",
+    "foeyonghai"
+   ],
+   [
+    "igings",
+    "ing"
+   ],
+   [
+    "termijn",
+    "langetermijn"
+   ],
+   [
+    "termijn",
+    "kortetermijn"
+   ],
+   [
+    "spand",
+    "hand-en-spand"
+   ],
+   [
+    "slacht",
+    "slag"
+   ],
+   [
+    "^pied$",
+    "pied-à-terre"
+   ],
+   [
+    "mmetje",
+    "mdje"
+   ],
+   [
+    "^G",
+    "'s-G"
+   ],
+   [
+    "ussen$",
+    "i"
+   ],
+   [
+    "ssed",
+    "st"
+   ],
+   [
+    "^persee$",
+    "per_se"
+   ],
+   [
+    "eh",
+    "é"
+   ],
+   [
+    "Bosnië-Herzegovina",
+    "Bosnië_en_Herzegovina"
+   ]
+  ],
+  "map": [
+   [
+    "e",
+    "é",
+    "è",
+    "ë",
+    "ê"
+   ],
+   [
+    "a",
+    "á",
+    "à",
+    "ä",
+    "â",
+    "å"
+   ],
+   [
+    "i",
+    "í",
+    "ì",
+    "ï",
+    "î"
+   ],
+   [
+    "o",
+    "ó",
+    "ò",
+    "ö",
+    "ô"
+   ],
+   [
+    "u",
+    "ú",
+    "ù",
+    "ü",
+    "û"
+   ],
+   [
+    "n",
+    "ñ"
+   ],
+   [
+    "c",
+    "ç"
+   ]
+  ],
+  "key": [
+   "qwertyuiop",
+   "asdfghjkl",
+   "zxcvbnm",
+   "qawsedrftgyhujikolp",
+   "azsxdcfvgbhnjmk",
+   "aze",
+   "qsd",
+   "lm",
+   "wx",
+   "aqz",
+   "qws"
+  ],
+  "try": "-ernitsaoldgkupmchbvjwfzyx'’ëqïéèö.êü12635407çà8û9îñäôERNITSAOLDGKUPMCHBVJWFZYX₂²€@"
+ }
+}

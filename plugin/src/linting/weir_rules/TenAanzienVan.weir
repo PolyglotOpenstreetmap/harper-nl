@@ -1,0 +1,12 @@
+expr main (te aanzien van)
+
+let message "The fixed expression is `ten aanzien van`."
+let messageNl "De vaste uitdrukking is `ten aanzien van`."
+let description "Corrects `te aanzien van` to `ten aanzien van`."
+let descriptionNl "Verbetert `te aanzien van` in `ten aanzien van`."
+let kind "Eggcorn"
+let becomes "ten aanzien van"
+
+test "Het beleid te aanzien van wonen." "Het beleid ten aanzien van wonen."
+allows "Het beleid ten aanzien van wonen."
+allows "Het aanzien van de stad."

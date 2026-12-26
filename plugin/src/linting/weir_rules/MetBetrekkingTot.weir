@@ -1,0 +1,12 @@
+expr main [(met betrekking op), (met betrekking van)]
+
+let message "The fixed expression is `met betrekking tot`."
+let messageNl "De vaste uitdrukking is `met betrekking tot`."
+let description "Corrects `met betrekking op` to `met betrekking tot`."
+let descriptionNl "Verbetert `met betrekking op` in `met betrekking tot`."
+let kind "Eggcorn"
+let becomes "met betrekking tot"
+
+test "Vragen met betrekking op de huur." "Vragen met betrekking tot de huur."
+allows "Vragen met betrekking tot de huur."
+allows "Dat heeft betrekking op de huur."

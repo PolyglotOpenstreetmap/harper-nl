@@ -1,0 +1,74 @@
+harper-nl — Dutch for Harper
+============================
+
+This repository combines three licences, file by file.
+
+
+Dictionary data — BSD-3-Clause
+------------------------------
+
+    data/dictionary.dict
+    data/annotations.json
+    data/compound_parts.tsv
+    data/compounds.json
+    data/forbidden.txt
+    data/nosuggest.txt
+
+These files are GENERATED from OpenTaal/opentaal-hunspell
+<https://github.com/OpenTaal/opentaal-hunspell>, the Dutch spelling dictionary
+made and maintained by Stichting OpenTaal <https://www.opentaal.org>:
+
+    (c) 2020 OpenTaal (Simon Brouwer, Sander van Geloven)
+    (c) 2006 - 2011 OpenTaal (Ruud Baars, Simon Brouwer)
+    (c) 2001 - 2005 Simon Brouwer and others
+    (c) 1996 Nederlandstalige TeX Gebruikersgroep
+
+OpenTaal offers it under the revised BSD licence (3-clause) or CC BY 3.0, at the
+user's choice. This repository uses it under the BSD licence, and the generated
+files stay under it. Full text: LICENSE-OPENTAAL.txt
+
+The dictionary is the work of OpenTaal. This repository translates it into files
+the plugin can read. OpenTaal has not reviewed or endorsed the result, and the
+quality mark (Keurmerk Spelling) its word list carries does not extend to it.
+
+
+Frequency classes — Creative Commons Attribution-ShareAlike 4.0
+---------------------------------------------------------------
+
+    data/frequency/classes.tsv
+
+This file assigns word forms one of three frequency classes, used to put common
+words first among spelling suggestions. The classes are derived from the Dutch
+OpenSubtitles frequency list of hermitdave/FrequencyWords
+<https://github.com/hermitdave/FrequencyWords> (content/2018/nl/nl_full.txt),
+whose content is licensed under CC BY-SA 4.0
+<https://creativecommons.org/licenses/by-sa/4.0/>. The counts were reduced to
+rank classes and only forms in OpenTaal's list were kept. See
+data/frequency/README.md. Full text: LICENSE-CC-BY-SA-4.0
+
+
+Code — Apache License 2.0
+-------------------------
+
+    scripts/, Makefile, plugin/, .github/, docs/
+
+Full text: LICENSE-APACHE-2.0
+
+Parts of it come from other projects under the same licence:
+
+  - sk-spell/harper-sk <https://github.com/sk-spell/harper-sk>, copyright 2026
+    Branislav Klocok: scripts/expand.py, and the structure and much of the code
+    of the other scripts, the Makefile, the workflows and the plugin. Changed
+    for Dutch.
+  - Dronakurl/harper-german <https://github.com/Dronakurl/harper-german>:
+    plugin/src/spell/compact_dict.rs and plugin/src/wasm_support.rs (by way of
+    harper-sk).
+
+
+The built module
+----------------
+
+harper-nl.wasm contains the dictionary data and the frequency classes, so every
+copy of it, and every package that carries it, contains material under all three
+licences. Pass this notice and the licence texts on with it. The releases have
+them next to the module.

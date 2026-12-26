@@ -1,0 +1,13 @@
+expr main (hun hebben)
+
+let message "`Hun` is not a subject. Write `zij hebben` or `ze hebben`."
+let messageNl "`Hun` is geen onderwerp. Schrijf `zij hebben` of `ze hebben`."
+let description "Corrects `hun hebben` to `zij hebben`."
+let descriptionNl "Verbetert `hun hebben` in `zij hebben`."
+let kind "Grammar"
+let becomes ["zij hebben", "ze hebben"]
+
+test "Hun hebben dat gedaan." "Zij hebben dat gedaan."
+test "Volgens mij hun hebben gelijk." "Volgens mij zij hebben gelijk."
+allows "Zij hebben hun huis verkocht."
+allows "Hun huis hebben ze verkocht."

@@ -1,0 +1,12 @@
+expr main (de enigste)
+
+let message "`Enigste` means the cutest. The only one is `de enige`."
+let messageNl "`Enigste` betekent leukste. Bedoelt u `de enige`?"
+let description "Corrects `de enigste` to `de enige`."
+let descriptionNl "Verbetert `de enigste` in `de enige`."
+let kind "Nonstandard"
+let becomes "de enige"
+
+test "Hij is de enigste die het weet." "Hij is de enige die het weet."
+allows "Hij is de enige die het weet."
+allows "Het enige probleem."

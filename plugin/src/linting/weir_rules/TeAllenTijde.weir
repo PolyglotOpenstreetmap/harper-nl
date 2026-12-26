@@ -1,0 +1,13 @@
+expr main [(te alle tijden), (te alle tijde), (ten alle tijde), (ten alle tijden), (ten allen tijde), (ten allen tijden), (te allen tijden)]
+
+let message "The fixed expression is `te allen tijde`."
+let messageNl "De vaste uitdrukking is `te allen tijde`."
+let description "Corrects variants of `te allen tijde` (at all times)."
+let descriptionNl "Verbetert varianten van `te allen tijde`."
+let kind "Eggcorn"
+let becomes "te allen tijde"
+
+test "U kunt ten alle tijden bellen." "U kunt te allen tijde bellen."
+test "Dat mag te alle tijde." "Dat mag te allen tijde."
+allows "U kunt te allen tijde bellen."
+allows "Muziek van alle tijden."

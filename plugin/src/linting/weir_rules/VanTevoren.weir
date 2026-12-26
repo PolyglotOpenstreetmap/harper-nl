@@ -1,0 +1,12 @@
+expr main (van te voren)
+
+let message "Write `van tevoren` as two words."
+let messageNl "Schrijf `van tevoren` in twee woorden."
+let description "Corrects `van te voren` to `van tevoren`."
+let descriptionNl "Verbetert `van te voren` in `van tevoren`."
+let kind "BoundaryError"
+let becomes "van tevoren"
+
+test "Bel van te voren even." "Bel van tevoren even."
+allows "Bel van tevoren even."
+allows "Het schip kwam van verre."

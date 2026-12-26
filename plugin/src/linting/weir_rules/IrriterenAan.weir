@@ -1,0 +1,12 @@
+expr main (irriteer me aan)
+
+let message "You are annoyed by something: `erger me aan`. `Irriteren` takes no `me`."
+let messageNl "U ergert zich aan iets, of iets irriteert u."
+let description "Corrects `ik irriteer me aan` to `ik erger me aan`."
+let descriptionNl "Verbetert `ik irriteer me aan` in `ik erger me aan`."
+let kind "Malapropism"
+let becomes "erger me aan"
+
+test "Ik irriteer me aan dat geluid." "Ik erger me aan dat geluid."
+allows "Dat geluid irriteert me."
+allows "Ik erger me aan dat geluid."

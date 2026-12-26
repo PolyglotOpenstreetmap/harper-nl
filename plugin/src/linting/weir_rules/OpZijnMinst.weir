@@ -1,0 +1,12 @@
+expr main (op zijn minste)
+
+let message "The fixed expression is `op zijn minst`."
+let messageNl "De vaste uitdrukking is `op zijn minst`."
+let description "Corrects `op zijn minste` to `op zijn minst`."
+let descriptionNl "Verbetert `op zijn minste` in `op zijn minst`."
+let kind "Eggcorn"
+let becomes "op zijn minst"
+
+test "Dat is op zijn minste vreemd." "Dat is op zijn minst vreemd."
+allows "Dat is op zijn minst vreemd."
+allows "Ten minste drie mensen."

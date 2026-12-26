@@ -1,0 +1,12 @@
+expr main [(te plaatse), (ten plaatse)]
+
+let message "The fixed expression is `ter plaatse`."
+let messageNl "De vaste uitdrukking is `ter plaatse`."
+let description "Corrects `te plaatse` to `ter plaatse`."
+let descriptionNl "Verbetert `te plaatse` in `ter plaatse`."
+let kind "Eggcorn"
+let becomes "ter plaatse"
+
+test "De politie was snel te plaatse." "De politie was snel ter plaatse."
+allows "De politie was snel ter plaatse."
+allows "Een bod om te plaatsen."
